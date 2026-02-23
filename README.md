@@ -1,5 +1,7 @@
 # The O'Sullivan Threshold
 
+https://rdumasia303.github.io/the_osullivan_threshold/
+
 A paper on the convergence of intelligence and values, using Ronnie O'Sullivan's 146 break at the 2016 Welsh Open as its central metaphor.
 
 When O'Sullivan chose the pink over the easier black — sacrificing a maximum break for the *right* shot — he demonstrated something the orthogonality thesis says shouldn't exist: intelligence that converges on values not because it's told to, but because it sees further.
